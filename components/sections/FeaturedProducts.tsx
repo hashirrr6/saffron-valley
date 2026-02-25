@@ -23,7 +23,7 @@ const products: Product[] = [
     price: '$24.99',
     rating: 5,
     popular: true,
-    imageUrl: '/close-up-saffron-still-life-arrangement.jpg',
+    imageUrl: '/suffron.png',
   },
   {
     id: 2,
@@ -31,7 +31,7 @@ const products: Product[] = [
     description: 'True cinnamon sticks with warm, sweet aroma',
     price: '$12.99',
     rating: 5,
-    imageUrl: '/top-view-cinnamon-sticks-isolated-dark-surface.jpg',
+    imageUrl: '/cinnamon.png',
   },
   {
     id: 3,
@@ -39,7 +39,7 @@ const products: Product[] = [
     description: 'Golden turmeric powder from organic farms',
     price: '$8.99',
     rating: 4,
-    imageUrl: '/fresh-turmeric-root-powder-wooden-dishes-slices.jpg',
+    imageUrl: '/turmeric.png',
   },
   {
     id: 4,
@@ -47,7 +47,7 @@ const products: Product[] = [
     description: 'Freshly ground premium black peppercorns',
     price: '$9.99',
     rating: 5,
-    imageUrl: '/anas-alhajj-jtKNexfk33c-unsplash.jpg',
+    imageUrl: '/blackseed.png',
   },
   {
     id: 5,
@@ -72,7 +72,7 @@ const products: Product[] = [
     description: 'Earthy, warm cumin seeds for authentic flavors',
     price: '$6.99',
     rating: 4,
-    imageUrl: '/jaspreet-kalsi-aXN6AOiwjtA-unsplash.jpg',
+    imageUrl: '/cumin.png',
   },
   {
     id: 8,
